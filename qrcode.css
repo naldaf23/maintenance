@@ -69,4 +69,6 @@ li b{display:block;font-size:1.05rem}li small{color:var(--muted)}
 
 #wa{width:100%;padding:13px;border:0;border-radius:99px;background:var(--accent);color:var(--on);font:inherit;font-weight:800;cursor:pointer}
 
+.priceJasa{width:100%;padding:13px;border:0;border-radius:99px;background:var(--accent);color:var(--on);font:inherit;font-weight:800;cursor:pointer}
+
 #wa:disabled{opacity:.45;cursor:not-allowed}
